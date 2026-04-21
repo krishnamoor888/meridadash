@@ -1,0 +1,10 @@
+{
+    "configurations": [
+        {
+            "name": "Flutter (lib\\screens\\tasks.dart)",
+            "type": "dart",
+            "request": "launch",
+            "program": "lib\\screens\\tasks.dart"
+        }
+    ]
+}
